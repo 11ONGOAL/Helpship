@@ -5,7 +5,7 @@ window.PRODUCTS = [
     "name": "Balsam Multifuncțional pentru Masaj și Îngrijirea Pielii",
     "description": "Miracle Balm este un balsam cosmetic multifuncțional pentru îngrijirea pielii și masaj corporal.",
     "price": "8 Lei",
-    "stock": "500",
+    "stock": "285",
     "video": "",
     "category": "Beauty",
     "image": "assets/images/balsam-multifunctional-pentru-masaj-si-ingrijirea-pielii-1.png",
