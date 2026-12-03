@@ -347,18 +347,6 @@ window.PRODUCTS = [
     "image": "assets/images/banda-adeziva-etansare-baie-bucatarie-1.png",
     "featured": false
   },
-            {
-    "id": 101,
-    "slug": "fatete-dentare",
-    "name": "Fațete dentare",
-    "description": "Kit cosmetic Snap-On Smile pentru modelare dentară, cu forme pentru ambele arcade, material de adaptare și cutie de depozitare.",
-    "price": "10 Lei",
-    "stock": "0",
-    "video": "",
-    "category": "Beauty",
-    "image": "assets/images/fatete-dentare-2.png",
-    "featured": false
-  },
            {
     "id": 100,
     "slug": "sampon-colorant-3in1-negru-saten-100ml",
@@ -1534,6 +1522,18 @@ window.PRODUCTS = [
     "video": "",
     "category": "Casă și grădină",
     "image": "assets/images/set-30-tablete-repelente-pentru-insecte-formula-pe-baza-de-plante-1.png",
+    "featured": false
+  },
+          {
+    "id": 101,
+    "slug": "fatete-dentare",
+    "name": "Fațete dentare",
+    "description": "Kit cosmetic Snap-On Smile pentru modelare dentară, cu forme pentru ambele arcade, material de adaptare și cutie de depozitare.",
+    "price": "10 Lei",
+    "stock": "0",
+    "video": "",
+    "category": "Beauty",
+    "image": "assets/images/fatete-dentare-2.png",
     "featured": false
   },
 ];
