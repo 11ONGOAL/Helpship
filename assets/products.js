@@ -353,7 +353,7 @@ window.PRODUCTS = [
     "name": "Fațete dentare",
     "description": "Kit cosmetic Snap-On Smile pentru modelare dentară, cu forme pentru ambele arcade, material de adaptare și cutie de depozitare.",
     "price": "10 Lei",
-    "stock": "600",
+    "stock": "0",
     "video": "",
     "category": "Beauty",
     "image": "assets/images/fatete-dentare-2.png",
