@@ -1512,4 +1512,16 @@ window.PRODUCTS = [
     "image": "assets/images/sapun-antifungic-cu-ulei-de-arbore-de-ceai-4.png",
     "featured": false
   },
+         {
+    "id": 136,
+    "slug": "set-30-tablete-repelente-pentru-insecte-formula-pe-baza-de-plante",
+    "name": "Set 30 Tablete Repelente pentru Insecte Formulă pe Bază de Plante",
+    "description": "Tabletele repelente pentru insecte KineShineX sunt concepute pentru utilizarea în spațiile interioare, fiind prezentate ca o soluție practică pentru descurajarea prezenței insectelor și menținerea unui ambient plăcut în locuință.",
+    "price": "0 Lei",
+    "stock": "0",
+    "video": "",
+    "category": "Casă și grădină",
+    "image": "assets/images/set-30-tablete-repelente-pentru-insecte-formula-pe-baza-de-plante-1.png",
+    "featured": false
+  },
 ];
