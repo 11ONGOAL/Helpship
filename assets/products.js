@@ -1524,4 +1524,16 @@ window.PRODUCTS = [
     "image": "assets/images/set-10-pliculete-repelente-pentru-saltele-si-textile-3.png",
     "featured": false
   },
+         {
+    "id": 137,
+    "slug": "set-30-tablete-repelente-pentru-insecte-formula-pe-baza-de-plante",
+    "name": "Set 30 Tablete Repelente pentru Insecte Formulă pe Bază de Plante",
+    "description": "Tabletele repelente pentru insecte KineShineX sunt concepute pentru utilizarea în spațiile interioare, fiind prezentate ca o soluție practică pentru descurajarea prezenței insectelor și menținerea unui ambient plăcut în locuință.",
+    "price": "0 Lei",
+    "stock": "0",
+    "video": "",
+    "category": "Casă și grădină",
+    "image": "assets/images/set-30-tablete-repelente-pentru-insecte-formula-pe-baza-de-plante-1.png",
+    "featured": false
+  },
 ];
