@@ -160,7 +160,7 @@ window.PRODUCTS = [
     "slug": "covoras-decorativ-pentru-bradul-de-craciun",
     "name": "Covoraș Decorativ pentru Bradul de Crăciun",
     "description": "Covoraș decorativ pentru bradul de Crăciun, din blană artificială albă, 50 × 50 cm, cu textură pufoasă și efect vizual de zăpadă.",
-    "price": "19 Lei",
+    "price": "15 Lei",
     "stock": "3000",
     "video": "",
     "category": "Gadgeturi și accesorii",
