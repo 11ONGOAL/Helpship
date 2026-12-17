@@ -1544,7 +1544,7 @@ window.PRODUCTS = [
     "price": "0 Lei",
     "stock": "0",
     "video": "",
-    "category": "Beauty",
+    "category": "Animale",
     "image": "assets/images/Disc cupru (5).webp",
     "featured": true
   },
