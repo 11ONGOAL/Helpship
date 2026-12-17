@@ -1536,4 +1536,16 @@ window.PRODUCTS = [
     "image": "assets/images/spray-pentru-vergeturi.webp",
     "featured": true
   },
+         {
+    "id": 135,
+    "slug": "disc-cupru-bol-apa-caini",
+    "name": "Disc din Cupru 99,9% pentru Bolul de Apă al Câinilor",
+    "description": "Disc din cupru cu puritate declarată de 99,9%, accesoriu reutilizabil destinat bolurilor de apă ale câinilor.",
+    "price": "0 Lei",
+    "stock": "0",
+    "video": "",
+    "category": "Beauty",
+    "image": "assets/images/Disc cupru (5).webp",
+    "featured": true
+  },
 ];
