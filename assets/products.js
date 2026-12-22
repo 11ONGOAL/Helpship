@@ -1560,4 +1560,16 @@ window.PRODUCTS = [
     "image": "assets/images/perna-cervicala-auto-1.webp",
     "featured": true
   },
+         {
+    "id": 137,
+    "slug": "set-4-cleme-reglabile-fixare-cearsaf-actualizat",
+    "name": "Set 4 Cleme Reglabile pentru Fixarea Cearșafului pe Saltea",
+    "description": "Sistem practic de fixare a cearșafului la colțurile saltelei, conceput pentru a preveni alunecarea și deplasarea acestuia.",
+    "price": "0 Lei",
+    "stock": "0",
+    "video": "",
+    "category": "Casă și Grădină",
+    "image": "assets/images/cleme-prindere-cearsaf-1.webp",
+    "featured": true
+  },
 ];
